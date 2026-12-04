@@ -59,24 +59,6 @@
 
 ---
 
-### 📊 Estatísticas no GitHub
-
-
-<div align="center">
-  <!-- Sequência de commits (Streak Stats) -->
-  <img height="165em" src="https://streak-stats.demolab.com?user=cai0-castr0&theme=tokyonight&hide_border=true" alt="Sequência de Commits" />
-
-  <!-- Linguagens mais usadas -->
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cai0-castr0&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens Mais Usadas" />
-</div>
-
-<div align="center">
-  <!-- Gráfico de atividade nos últimos 30 dias -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cai0-castr0&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de Atividade" width="95%" />
-</div>
-
----
-
 <details>
   <summary><b>📌 Projetos em Destaque e Certificações (Clique para expandir)</b></summary>
   <br />
