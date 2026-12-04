@@ -4,7 +4,7 @@
 
   <h1>Olá, eu sou Caio 👋</h1>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Desenvolvedor+Full+Stack;Automacao+e+Agentes+de+IA;Python+%7C+Java+%7C+React+%7C+SQL" alt="Apresentação Animada" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Desenvolvedor+Full+Stack;Automação+e+Agentes+de+IA;Python+%7C+Java+%7C+React+%7C+SQL" alt="Apresentação Animada" />
 
   <p>
     Desenvolvedor de Software Full-Stack; Atualmente trabalhando em Automação de Processos e Agentes de IA utilizando Python; Tenho interesse em ser Analista de Dados.
